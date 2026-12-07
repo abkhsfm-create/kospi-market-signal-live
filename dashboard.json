@@ -1,57 +1,45 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T10:59:50.178Z",
-  "freshUntil": "2026-12-04T20:30:00+09:00",
+  "generatedAt": "2026-12-07T02:54:30.748Z",
+  "freshUntil": "2026-12-07T19:30:00+09:00",
   "phase": "morning",
-  "predictionDate": "2026-11-30",
+  "predictionDate": "2026-12-07",
   "forecastTimeKst": "07:00",
-  "sourceCommit": "d751e89048a3f2fd002affad674bd7d1b8c66af3",
+  "sourceCommit": "aa2d68dea135a7e1f4b0e893ad90a1485d08eb8b",
   "dashboard": {
-    "predictionDate": "2026-11-30",
-    "createdAt": "2026-11-30T03:18:28.705Z",
+    "predictionDate": "2026-12-07",
+    "createdAt": "2026-12-07T02:54:28.504Z",
     "forecastTimeKst": "07:00",
     "performanceEligible": false,
     "recovery": null,
     "sourceStatus": "partial",
-    "evaluation": {
-      "completedAt": "2026-12-03T12:56:16.231Z",
-      "eligible": false,
-      "preliminaryEligible": false,
-      "note": "예정된 시각에 고정되지 않은 예측은 성과 표본에서 제외됩니다."
-    },
+    "evaluation": null,
     "predictions": {
       "hyundai": {
         "name": "현대차",
         "ticker": "005380",
-        "priorClose": 269000,
-        "priorVolume": 387943,
-        "volumeRatio": 0.79,
+        "priorClose": 269500,
+        "priorVolume": 853814,
+        "volumeRatio": 1.83,
         "foreignNetBuy": null,
-        "expectedOpenPrice": 273500,
-        "expectedOpenChangePct": 1.68,
+        "expectedOpenPrice": 266800,
+        "expectedOpenChangePct": -1.02,
         "expectedOpenRange": {
-          "low": 265500,
-          "high": 280700
+          "low": 258900,
+          "high": 274500
         },
-        "expectedClosePrice": 271800,
-        "expectedPrice": 271800,
-        "expectedCloseChangePct": 1.03,
-        "predictedChangePct": 1.03,
+        "expectedClosePrice": 266600,
+        "expectedPrice": 266600,
+        "expectedCloseChangePct": -1.09,
+        "predictedChangePct": -1.09,
         "expectedCloseRange": {
-          "low": 259600,
-          "high": 286800
+          "low": 254300,
+          "high": 280800
         },
-        "expectedIntradayChangePct": -0.64,
-        "upProbability": 61,
-        "direction": "상승 우세",
-        "evaluation": {
-          "actualOpenPrice": 273500,
-          "actualClosePrice": 282000,
-          "openPriceErrorPct": 0,
-          "closePriceErrorPct": 3.62,
-          "eligible": false,
-          "preliminaryEligible": false
-        },
+        "expectedIntradayChangePct": -0.07,
+        "upProbability": 31,
+        "direction": "하락 우세",
+        "evaluation": null,
         "calibration": {
           "foreignFlowSelected": false,
           "nightOverlayApplied": false,
@@ -61,35 +49,28 @@
       "samsung": {
         "name": "삼성전자",
         "ticker": "005930",
-        "priorClose": 179100,
-        "priorVolume": 14441255,
-        "volumeRatio": 0.79,
+        "priorClose": 188800,
+        "priorVolume": 26210588,
+        "volumeRatio": 1.45,
         "foreignNetBuy": null,
-        "expectedOpenPrice": 183600,
-        "expectedOpenChangePct": 2.54,
+        "expectedOpenPrice": 189900,
+        "expectedOpenChangePct": 0.6,
         "expectedOpenRange": {
-          "low": 177300,
-          "high": 189000
+          "low": 183200,
+          "high": 195600
         },
-        "expectedClosePrice": 181600,
-        "expectedPrice": 181600,
-        "expectedCloseChangePct": 1.39,
-        "predictedChangePct": 1.39,
+        "expectedClosePrice": 186200,
+        "expectedPrice": 186200,
+        "expectedCloseChangePct": -1.37,
+        "predictedChangePct": -1.37,
         "expectedCloseRange": {
-          "low": 171000,
-          "high": 190600
+          "low": 174900,
+          "high": 196100
         },
-        "expectedIntradayChangePct": -1.12,
-        "upProbability": 66,
-        "direction": "상승 우세",
-        "evaluation": {
-          "actualOpenPrice": 182500,
-          "actualClosePrice": 191700,
-          "openPriceErrorPct": 0.6,
-          "closePriceErrorPct": 5.27,
-          "eligible": false,
-          "preliminaryEligible": false
-        },
+        "expectedIntradayChangePct": -1.96,
+        "upProbability": 37,
+        "direction": "하락 우세",
+        "evaluation": null,
         "calibration": {
           "foreignFlowSelected": false,
           "nightOverlayApplied": true,
@@ -99,35 +80,28 @@
       "hynix": {
         "name": "SK하이닉스",
         "ticker": "000660",
-        "priorClose": 1110000,
-        "priorVolume": 3034278,
-        "volumeRatio": 0.79,
+        "priorClose": 1253000,
+        "priorVolume": 5719607,
+        "volumeRatio": 1.4,
         "foreignNetBuy": null,
-        "expectedOpenPrice": 1144600,
-        "expectedOpenChangePct": 3.12,
+        "expectedOpenPrice": 1216400,
+        "expectedOpenChangePct": -2.92,
         "expectedOpenRange": {
-          "low": 1106100,
-          "high": 1191400
+          "low": 1173400,
+          "high": 1267900
         },
-        "expectedClosePrice": 1125200,
-        "expectedPrice": 1125200,
-        "expectedCloseChangePct": 1.37,
-        "predictedChangePct": 1.37,
+        "expectedClosePrice": 1234000,
+        "expectedPrice": 1234000,
+        "expectedCloseChangePct": -1.52,
+        "predictedChangePct": -1.52,
         "expectedCloseRange": {
-          "low": 1051200,
-          "high": 1200400
+          "low": 1144600,
+          "high": 1319500
         },
-        "expectedIntradayChangePct": -1.7,
-        "upProbability": 66,
-        "direction": "상승 우세",
-        "evaluation": {
-          "actualOpenPrice": 1165000,
-          "actualClosePrice": 1237000,
-          "openPriceErrorPct": 1.75,
-          "closePriceErrorPct": 9.04,
-          "eligible": false,
-          "preliminaryEligible": false
-        },
+        "expectedIntradayChangePct": 1.44,
+        "upProbability": 37,
+        "direction": "하락 우세",
+        "evaluation": null,
         "calibration": {
           "foreignFlowSelected": false,
           "nightOverlayApplied": false,
@@ -138,101 +112,89 @@
     "markets": {
       "kospiNight": {
         "label": "KOSPI200 야간선물",
-        "close": 760.05,
-        "changePct": 0.38
+        "close": 826.3,
+        "changePct": 1.6
       },
       "nasdaq": {
         "label": "NASDAQ Composite",
-        "close": 24129.5,
-        "changePct": 2.31
+        "close": 24186.78,
+        "changePct": -2.37
       },
       "ewy": {
         "label": "미국 상장 한국 ETF (EWY)",
-        "close": 135.86,
-        "changePct": 5.16
+        "close": 148.08,
+        "changePct": -4.58
       },
       "soxx": {
         "label": "반도체 ETF (SOXX)",
-        "close": 134.07,
-        "changePct": 4.76
+        "close": 137.6,
+        "changePct": -6.59
       },
       "micron": {
         "label": "Micron",
-        "close": 646.95,
-        "changePct": 7.6
+        "close": 727.08,
+        "changePct": -4.47
       },
       "nvidia": {
         "label": "NVIDIA",
-        "close": 150.49,
-        "changePct": 0.8
+        "close": 138.81,
+        "changePct": -7.81
       },
       "sandisk": {
         "label": "SanDisk",
-        "close": 94.39,
-        "changePct": -2.71
+        "close": 102.46,
+        "changePct": 1.33
       },
       "wti": {
         "label": "WTI",
-        "close": 83.78,
-        "changePct": 0.84
+        "close": 84.19,
+        "changePct": 1.25
       },
       "brent": {
         "label": "Brent",
-        "close": 91.47,
-        "changePct": -4.16
+        "close": 92.88,
+        "changePct": 1.36
       },
       "usdkrw": {
         "label": "USD/KRW",
-        "close": 1332.9,
-        "changePct": -0.79
+        "close": 1316.25,
+        "changePct": -0.01
       }
     },
     "finalForecast": {
-      "predictionDate": "2026-11-30",
-      "createdAt": "2026-11-30T03:18:28.705Z",
+      "predictionDate": "2026-12-07",
+      "createdAt": "2026-12-07T02:54:28.504Z",
       "forecastTimeKst": "07:00",
       "performanceEligible": false,
       "recovery": null,
       "sourceStatus": "partial",
-      "evaluation": {
-        "completedAt": "2026-12-03T12:56:16.231Z",
-        "eligible": false,
-        "preliminaryEligible": false,
-        "note": "예정된 시각에 고정되지 않은 예측은 성과 표본에서 제외됩니다."
-      },
+      "evaluation": null,
       "predictions": {
         "hyundai": {
           "name": "현대차",
           "ticker": "005380",
-          "priorClose": 269000,
-          "priorVolume": 387943,
-          "volumeRatio": 0.79,
+          "priorClose": 269500,
+          "priorVolume": 853814,
+          "volumeRatio": 1.83,
           "foreignNetBuy": null,
-          "expectedOpenPrice": 273500,
-          "expectedOpenChangePct": 1.68,
+          "expectedOpenPrice": 266800,
+          "expectedOpenChangePct": -1.02,
           "expectedOpenRange": {
-            "low": 265500,
-            "high": 280700
+            "low": 258900,
+            "high": 274500
           },
-          "expectedClosePrice": 271800,
-          "expectedPrice": 271800,
-          "expectedCloseChangePct": 1.03,
-          "predictedChangePct": 1.03,
+          "expectedClosePrice": 266600,
+          "expectedPrice": 266600,
+          "expectedCloseChangePct": -1.09,
+          "predictedChangePct": -1.09,
           "expectedCloseRange": {
-            "low": 259600,
-            "high": 286800
+            "low": 254300,
+            "high": 280800
           },
-          "expectedIntradayChangePct": -0.64,
-          "upProbability": 61,
-          "direction": "상승 우세",
-          "evaluation": {
-            "actualOpenPrice": 273500,
-            "actualClosePrice": 282000,
-            "openPriceErrorPct": 0,
-            "closePriceErrorPct": 3.62,
-            "eligible": false,
-            "preliminaryEligible": false
-          },
+          "expectedIntradayChangePct": -0.07,
+          "upProbability": 31,
+          "direction": "하락 우세",
+          "evaluation": null,
           "calibration": {
             "foreignFlowSelected": false,
             "nightOverlayApplied": false,
@@ -242,35 +204,28 @@
         "samsung": {
           "name": "삼성전자",
           "ticker": "005930",
-          "priorClose": 179100,
-          "priorVolume": 14441255,
-          "volumeRatio": 0.79,
+          "priorClose": 188800,
+          "priorVolume": 26210588,
+          "volumeRatio": 1.45,
           "foreignNetBuy": null,
-          "expectedOpenPrice": 183600,
-          "expectedOpenChangePct": 2.54,
+          "expectedOpenPrice": 189900,
+          "expectedOpenChangePct": 0.6,
           "expectedOpenRange": {
-            "low": 177300,
-            "high": 189000
+            "low": 183200,
+            "high": 195600
           },
-          "expectedClosePrice": 181600,
-          "expectedPrice": 181600,
-          "expectedCloseChangePct": 1.39,
-          "predictedChangePct": 1.39,
+          "expectedClosePrice": 186200,
+          "expectedPrice": 186200,
+          "expectedCloseChangePct": -1.37,
+          "predictedChangePct": -1.37,
           "expectedCloseRange": {
-            "low": 171000,
-            "high": 190600
+            "low": 174900,
+            "high": 196100
           },
-          "expectedIntradayChangePct": -1.12,
-          "upProbability": 66,
-          "direction": "상승 우세",
-          "evaluation": {
-            "actualOpenPrice": 182500,
-            "actualClosePrice": 191700,
-            "openPriceErrorPct": 0.6,
-            "closePriceErrorPct": 5.27,
-            "eligible": false,
-            "preliminaryEligible": false
-          },
+          "expectedIntradayChangePct": -1.96,
+          "upProbability": 37,
+          "direction": "하락 우세",
+          "evaluation": null,
           "calibration": {
             "foreignFlowSelected": false,
             "nightOverlayApplied": true,
@@ -280,35 +235,28 @@
         "hynix": {
           "name": "SK하이닉스",
           "ticker": "000660",
-          "priorClose": 1110000,
-          "priorVolume": 3034278,
-          "volumeRatio": 0.79,
+          "priorClose": 1253000,
+          "priorVolume": 5719607,
+          "volumeRatio": 1.4,
           "foreignNetBuy": null,
-          "expectedOpenPrice": 1144600,
-          "expectedOpenChangePct": 3.12,
+          "expectedOpenPrice": 1216400,
+          "expectedOpenChangePct": -2.92,
           "expectedOpenRange": {
-            "low": 1106100,
-            "high": 1191400
+            "low": 1173400,
+            "high": 1267900
           },
-          "expectedClosePrice": 1125200,
-          "expectedPrice": 1125200,
-          "expectedCloseChangePct": 1.37,
-          "predictedChangePct": 1.37,
+          "expectedClosePrice": 1234000,
+          "expectedPrice": 1234000,
+          "expectedCloseChangePct": -1.52,
+          "predictedChangePct": -1.52,
           "expectedCloseRange": {
-            "low": 1051200,
-            "high": 1200400
+            "low": 1144600,
+            "high": 1319500
           },
-          "expectedIntradayChangePct": -1.7,
-          "upProbability": 66,
-          "direction": "상승 우세",
-          "evaluation": {
-            "actualOpenPrice": 1165000,
-            "actualClosePrice": 1237000,
-            "openPriceErrorPct": 1.75,
-            "closePriceErrorPct": 9.04,
-            "eligible": false,
-            "preliminaryEligible": false
-          },
+          "expectedIntradayChangePct": 1.44,
+          "upProbability": 37,
+          "direction": "하락 우세",
+          "evaluation": null,
           "calibration": {
             "foreignFlowSelected": false,
             "nightOverlayApplied": false,
@@ -319,53 +267,53 @@
       "markets": {
         "kospiNight": {
           "label": "KOSPI200 야간선물",
-          "close": 760.05,
-          "changePct": 0.38
+          "close": 826.3,
+          "changePct": 1.6
         },
         "nasdaq": {
           "label": "NASDAQ Composite",
-          "close": 24129.5,
-          "changePct": 2.31
+          "close": 24186.78,
+          "changePct": -2.37
         },
         "ewy": {
           "label": "미국 상장 한국 ETF (EWY)",
-          "close": 135.86,
-          "changePct": 5.16
+          "close": 148.08,
+          "changePct": -4.58
         },
         "soxx": {
           "label": "반도체 ETF (SOXX)",
-          "close": 134.07,
-          "changePct": 4.76
+          "close": 137.6,
+          "changePct": -6.59
         },
         "micron": {
           "label": "Micron",
-          "close": 646.95,
-          "changePct": 7.6
+          "close": 727.08,
+          "changePct": -4.47
         },
         "nvidia": {
           "label": "NVIDIA",
-          "close": 150.49,
-          "changePct": 0.8
+          "close": 138.81,
+          "changePct": -7.81
         },
         "sandisk": {
           "label": "SanDisk",
-          "close": 94.39,
-          "changePct": -2.71
+          "close": 102.46,
+          "changePct": 1.33
         },
         "wti": {
           "label": "WTI",
-          "close": 83.78,
-          "changePct": 0.84
+          "close": 84.19,
+          "changePct": 1.25
         },
         "brent": {
           "label": "Brent",
-          "close": 91.47,
-          "changePct": -4.16
+          "close": 92.88,
+          "changePct": 1.36
         },
         "usdkrw": {
           "label": "USD/KRW",
-          "close": 1332.9,
-          "changePct": -0.79
+          "close": 1316.25,
+          "changePct": -0.01
         }
       }
     },
@@ -518,6 +466,20 @@
     }
   },
   "history": [
+    {
+      "predictionDate": "2026-12-07",
+      "predictions": {
+        "hyundai": {
+          "upProbability": 31
+        },
+        "samsung": {
+          "upProbability": 37
+        },
+        "hynix": {
+          "upProbability": 37
+        }
+      }
+    },
     {
       "predictionDate": "2026-11-30",
       "predictions": {
@@ -699,20 +661,6 @@
           "upProbability": 28
         }
       }
-    },
-    {
-      "predictionDate": "2026-11-11",
-      "predictions": {
-        "hyundai": {
-          "upProbability": 43
-        },
-        "samsung": {
-          "upProbability": 49
-        },
-        "hynix": {
-          "upProbability": 47
-        }
-      }
     }
   ],
   "analytics": {
@@ -727,20 +675,20 @@
     "preliminaryOpenDirectionAccuracy": 67,
     "preliminaryMeanOpenPriceErrorPct": 2.25,
     "historicalCalibration": {
-      "averageOpenMae": 2.31,
-      "averageCloseMae": 4.12,
+      "averageOpenMae": 2.33,
+      "averageCloseMae": 4.13,
       "stocks": {
         "hyundai": {
           "open": {
-            "mae": 1.72,
-            "directionalAccuracy": 73,
+            "mae": 1.76,
+            "directionalAccuracy": 72,
             "nightOverlay": {
               "accepted": false,
               "holdoutRows": 90
             }
           },
           "close": {
-            "mae": 3.14,
+            "mae": 3.19,
             "directionalAccuracy": 58,
             "nightOverlay": {
               "accepted": false,
@@ -787,29 +735,29 @@
       }
     },
     "historicalPreliminaryCalibration": {
-      "averageOpenMae": 2.7,
+      "averageOpenMae": 2.75,
       "averageCloseMae": null,
       "stocks": {
         "hyundai": {
           "open": {
-            "mae": 2.04,
-            "directionalAccuracy": 59,
+            "mae": 2.06,
+            "directionalAccuracy": 58,
             "nightOverlay": null
           },
           "close": null
         },
         "samsung": {
           "open": {
-            "mae": 2.82,
-            "directionalAccuracy": 52,
+            "mae": 2.84,
+            "directionalAccuracy": 51,
             "nightOverlay": null
           },
           "close": null
         },
         "hynix": {
           "open": {
-            "mae": 3.25,
-            "directionalAccuracy": 55,
+            "mae": 3.35,
+            "directionalAccuracy": 51,
             "nightOverlay": null
           },
           "close": null
@@ -910,36 +858,6 @@
     ]
   },
   "automationGaps": [
-    {
-      "id": "2026-11-06:evaluate",
-      "predictionDate": "2026-11-06",
-      "phase": "evaluate",
-      "scheduledDateKst": "2026-11-06",
-      "scheduledTimeKst": "20:00",
-      "status": "missed",
-      "detectedAt": "2026-11-09T01:13:22.059Z",
-      "reason": "후속 클라우드 단계가 직전 예약 슬롯의 적격 결과를 찾지 못했습니다."
-    },
-    {
-      "id": "2026-11-09:final",
-      "predictionDate": "2026-11-09",
-      "phase": "final",
-      "scheduledDateKst": "2026-11-09",
-      "scheduledTimeKst": "07:00",
-      "status": "missed",
-      "detectedAt": "2026-11-09T01:37:25.258Z",
-      "reason": "Forecast phase morning failed with status 1."
-    },
-    {
-      "id": "2026-11-09:preliminary",
-      "predictionDate": "2026-11-09",
-      "phase": "preliminary",
-      "scheduledDateKst": "2026-11-06",
-      "scheduledTimeKst": "19:00",
-      "status": "missed",
-      "detectedAt": "2026-11-09T01:13:22.059Z",
-      "reason": "후속 클라우드 단계가 직전 예약 슬롯의 적격 결과를 찾지 못했습니다."
-    },
     {
       "id": "2026-11-09:evaluate",
       "predictionDate": "2026-11-09",
@@ -1509,6 +1427,36 @@
       "status": "missed",
       "detectedAt": "2026-12-03T12:03:57.130Z",
       "reason": "예약 실행이 해당 시간창 안에 전망 또는 채점을 완료하지 못했습니다."
+    },
+    {
+      "id": "2026-12-04:evaluate",
+      "predictionDate": "2026-12-04",
+      "phase": "evaluate",
+      "scheduledDateKst": "2026-12-04",
+      "scheduledTimeKst": "20:00",
+      "status": "missed",
+      "detectedAt": "2026-12-07T02:53:26.521Z",
+      "reason": "후속 클라우드 단계가 직전 예약 슬롯의 적격 결과를 찾지 못했습니다."
+    },
+    {
+      "id": "2026-12-07:final",
+      "predictionDate": "2026-12-07",
+      "phase": "final",
+      "scheduledDateKst": "2026-12-07",
+      "scheduledTimeKst": "07:00",
+      "status": "missed",
+      "detectedAt": "2026-12-07T02:54:28.765Z",
+      "reason": "Forecast phase morning failed with status 1."
+    },
+    {
+      "id": "2026-12-07:preliminary",
+      "predictionDate": "2026-12-07",
+      "phase": "preliminary",
+      "scheduledDateKst": "2026-12-04",
+      "scheduledTimeKst": "19:00",
+      "status": "missed",
+      "detectedAt": "2026-12-07T02:53:26.521Z",
+      "reason": "후속 클라우드 단계가 직전 예약 슬롯의 적격 결과를 찾지 못했습니다."
     }
   ],
   "readOnly": true

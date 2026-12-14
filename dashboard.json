@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:41:40.397Z",
+  "generatedAt": "2026-12-14T09:56:57.866Z",
   "freshUntil": "2026-12-14T19:30:00+09:00",
   "phase": "morning",
   "predictionDate": "2026-12-09",
   "forecastTimeKst": "07:00",
-  "sourceCommit": "b9a7153f3551c5e6a65b31e13a27c8108c2c611b",
+  "sourceCommit": "1377c05cc56f7a6cb71700f7f815aa491c32a0c9",
   "dashboard": {
     "predictionDate": "2026-12-09",
     "createdAt": "2026-12-09T06:09:41.364Z",
@@ -1455,7 +1455,7 @@
       "scheduledDateKst": "2026-12-14",
       "scheduledTimeKst": "07:00",
       "status": "missed",
-      "detectedAt": "2026-12-14T09:41:38.800Z",
+      "detectedAt": "2026-12-14T09:56:55.588Z",
       "reason": "Forecast phase morning failed with status 1."
     }
   ],

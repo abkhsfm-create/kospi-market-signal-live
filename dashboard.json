@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T09:56:57.866Z",
-  "freshUntil": "2026-12-14T19:30:00+09:00",
+  "generatedAt": "2026-12-16T09:38:01.448Z",
+  "freshUntil": "2026-12-16T19:30:00+09:00",
   "phase": "morning",
   "predictionDate": "2026-12-09",
   "forecastTimeKst": "07:00",
-  "sourceCommit": "1377c05cc56f7a6cb71700f7f815aa491c32a0c9",
+  "sourceCommit": "baf4f0ce11ef6dcbc5704f303de3f493c2d0561e",
   "dashboard": {
     "predictionDate": "2026-12-09",
     "createdAt": "2026-12-09T06:09:41.364Z",
@@ -859,16 +859,6 @@
   },
   "automationGaps": [
     {
-      "id": "2026-11-12:evaluate",
-      "predictionDate": "2026-11-12",
-      "phase": "evaluate",
-      "scheduledDateKst": "2026-11-12",
-      "scheduledTimeKst": "20:00",
-      "status": "missed",
-      "detectedAt": "2026-11-13T02:07:58.465Z",
-      "reason": "후속 클라우드 단계가 직전 예약 슬롯의 적격 결과를 찾지 못했습니다."
-    },
-    {
       "id": "2026-11-13:final",
       "predictionDate": "2026-11-13",
       "phase": "final",
@@ -1456,6 +1446,16 @@
       "scheduledTimeKst": "07:00",
       "status": "missed",
       "detectedAt": "2026-12-14T09:56:55.588Z",
+      "reason": "Forecast phase morning failed with status 1."
+    },
+    {
+      "id": "2026-12-16:final",
+      "predictionDate": "2026-12-16",
+      "phase": "final",
+      "scheduledDateKst": "2026-12-16",
+      "scheduledTimeKst": "07:00",
+      "status": "missed",
+      "detectedAt": "2026-12-16T09:37:59.746Z",
       "reason": "Forecast phase morning failed with status 1."
     }
   ],

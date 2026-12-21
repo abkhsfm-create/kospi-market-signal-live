@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T00:45:31.131Z",
+  "generatedAt": "2026-12-21T01:05:45.142Z",
   "freshUntil": "2026-12-21T19:30:00+09:00",
   "phase": "morning",
   "predictionDate": "2026-12-21",
   "forecastTimeKst": "07:00",
-  "sourceCommit": "6989ca83e82c4f3f09292dbc0d7a3d968dd7f624",
+  "sourceCommit": "42df72f8bfc5ae258a099692ebbdf384b1bbe5fc",
   "dashboard": {
     "predictionDate": "2026-12-21",
-    "createdAt": "2026-12-21T00:45:29.446Z",
+    "createdAt": "2026-12-21T01:05:42.387Z",
     "forecastTimeKst": "07:00",
     "performanceEligible": false,
     "recovery": null,
@@ -147,23 +147,23 @@
       },
       "wti": {
         "label": "WTI",
-        "close": 81.23,
-        "changePct": -0.02
+        "close": 80.89,
+        "changePct": -0.44
       },
       "brent": {
         "label": "Brent",
-        "close": 88.36,
-        "changePct": -1.84
+        "close": 88,
+        "changePct": -2.24
       },
       "usdkrw": {
         "label": "USD/KRW",
-        "close": 1339.91,
-        "changePct": 0.08
+        "close": 1340.9,
+        "changePct": 0.16
       }
     },
     "finalForecast": {
       "predictionDate": "2026-12-21",
-      "createdAt": "2026-12-21T00:45:29.446Z",
+      "createdAt": "2026-12-21T01:05:42.387Z",
       "forecastTimeKst": "07:00",
       "performanceEligible": false,
       "recovery": null,
@@ -302,18 +302,18 @@
         },
         "wti": {
           "label": "WTI",
-          "close": 81.23,
-          "changePct": -0.02
+          "close": 80.89,
+          "changePct": -0.44
         },
         "brent": {
           "label": "Brent",
-          "close": 88.36,
-          "changePct": -1.84
+          "close": 88,
+          "changePct": -2.24
         },
         "usdkrw": {
           "label": "USD/KRW",
-          "close": 1339.91,
-          "changePct": 0.08
+          "close": 1340.9,
+          "changePct": 0.16
         }
       }
     },
@@ -1445,7 +1445,7 @@
       "scheduledDateKst": "2026-12-21",
       "scheduledTimeKst": "07:00",
       "status": "missed",
-      "detectedAt": "2026-12-21T00:45:29.574Z",
+      "detectedAt": "2026-12-21T01:05:42.805Z",
       "reason": "Forecast phase morning failed with status 1."
     },
     {

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:15:28.999Z",
+  "generatedAt": "2026-12-30T02:35:27.729Z",
   "freshUntil": "2026-12-30T19:30:00+09:00",
   "phase": "morning",
   "predictionDate": "2026-12-30",
   "forecastTimeKst": "07:00",
-  "sourceCommit": "bb55cf522715d2276bf04309ecc9f522d9964003",
+  "sourceCommit": "a45115aef46bb0dc21faaa6fbb6a20851d63139a",
   "dashboard": {
     "predictionDate": "2026-12-30",
     "createdAt": "2026-12-30T02:15:27.341Z",
